@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipQueue – Clipboard History for Mac</title>
+  <meta name="description" content="ClipQueue keeps your recent text and image clips right in the menu bar, ready to restore whenever you need them. 100% private, 100% offline." />
+  <meta name="keywords" content="clipboard manager, Mac clipboard history, clipboard tool, menu bar app, ClipQueue" />
+  <meta property="og:title" content="ClipQueue – Clipboard History for Mac" />
+  <meta property="og:description" content="A focused clipboard shelf for your recent copied text and images. Runs entirely on-device." />
+  <meta property="og:image" content="images/clipqueue-desktop-1280x800.png" />
+  <link rel="icon" href="images/icon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand" aria-label="ClipQueue home">
+        <img src="images/icon.png" alt="ClipQueue icon" class="nav-icon" />
+        <span>ClipQueue</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+      <a
+        id="nav-download"
+        href="https://apps.apple.com/app/id6762229906"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-sm"
+        aria-label="Download ClipQueue on the Mac App Store"
+      >Download</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-glow glow-1" aria-hidden="true"></div>
+    <div class="hero-glow glow-2" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        macOS Menu Bar App
+      </div>
+
+      <h1 class="hero-title">
+        Never Lose<br/>
+        <span class="gradient-text">What You Copied</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        ClipQueue keeps your recent text and image clips right in the menu bar,
+        ready to restore whenever you need them — completely offline, 100% private.
+      </p>
+
+      <div class="hero-actions">
+        <a
+          id="hero-appstore"
+          href="https://apps.apple.com/app/id6762229906"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="appstore-badge"
+          aria-label="Download ClipQueue on the Mac App Store"
+        >
+          <img
+            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+            alt="Download on the App Store"
+            width="180"
+            height="60"
+          />
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-screenshot">
+      <div class="screenshot-frame">
+        <img
+          src="images/clipqueue-desktop-1280x800.png"
+          alt="ClipQueue main interface showing clipboard history"
+          loading="eager"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURE TAGS ── -->
+  <section class="tags-strip">
+    <div class="container">
+      <ul class="tags-list" role="list">
+        <li class="tag"><span class="tag-icon">⚡</span> Instant Restore</li>
+        <li class="tag"><span class="tag-icon">🔒</span> 100% Offline</li>
+        <li class="tag"><span class="tag-icon">🖼️</span> Text &amp; Images</li>
+        <li class="tag"><span class="tag-icon">🗑️</span> One-Tap Clear</li>
+        <li class="tag"><span class="tag-icon">⚙️</span> Configurable Limits</li>
+        <li class="tag"><span class="tag-icon">🌙</span> Dark Mode</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ── -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Features</p>
+        <h2 class="section-title">Everything you need,<br/>nothing you don't</h2>
+        <p class="section-subtitle">A laser-focused tool that stays out of your way until you need it.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </div>
+          <h3>Clipboard History</h3>
+          <p>Every piece of text or image you copy is captured automatically and stored locally on your Mac — up to 200 clips.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+          </div>
+          <h3>Menu Bar Access</h3>
+          <p>Click the menu bar icon to see your recent clips. Select any item to put it back on your clipboard — then paste with ⌘V.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Local Only</h3>
+          <p>Your clipboard data never leaves your Mac. No cloud sync, no servers, no accounts — everything stays on-device.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>Image Support</h3>
+          <p>Screenshots, photos, and any image you copy are captured right alongside your text clips, ready to be restored.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </div>
+          <h3>Flexible Preferences</h3>
+          <p>Choose how many clips to remember (10–200), how many show in the panel, and whether history persists across launches.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+          </div>
+          <h3>Clear On Demand</h3>
+          <p>Delete individual clips or wipe your entire history with one tap. Clearing is instant and complete — nothing lingers.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SCREENSHOTS ── -->
+  <section class="screenshots section" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">See it in action</p>
+        <h2 class="section-title">Designed for your workflow</h2>
+        <p class="section-subtitle">A clean, native macOS experience that blends right into your system.</p>
+      </div>
+
+      <div class="screenshots-list">
+
+        <div class="screenshot-item">
+          <div class="screenshot-meta">
+            <h3>Recover Anything You Copy</h3>
+            <p>ClipQueue keeps your recent text and image clips right in the menu bar, ready to restore whenever you need them. Select any saved clip to put it back on your clipboard, then paste with ⌘V.</p>
+            <ul class="feature-list">
+              <li>Restore recent text and images instantly</li>
+              <li>Keep clipboard history local to your Mac</li>
+              <li>Clear individual items or wipe the queue</li>
+            </ul>
+          </div>
+          <div class="screenshot-img-wrap">
+            <img src="images/clipqueue-desktop-1280x800.png" alt="ClipQueue menu bar panel showing clipboard history" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="screenshot-item screenshot-item--reverse">
+          <div class="screenshot-meta">
+            <h3>Clear Sensitive Clips Anytime</h3>
+            <p>See exactly what is stored, keep clipboard history on your Mac, and wipe the queue in one move whenever you want a clean slate.</p>
+            <ul class="feature-list">
+              <li>History stays local to this Mac</li>
+              <li>See how many clips are saved right now</li>
+              <li>Clear everything with one action</li>
+            </ul>
+          </div>
+          <div class="screenshot-img-wrap">
+            <img src="images/clipqueue-history-1280x800.png" alt="ClipQueue history and cleanup preferences" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="screenshot-item">
+          <div class="screenshot-meta">
+            <h3>Make the Shelf Work Your Way</h3>
+            <p>Choose how many clips ClipQueue remembers, control what appears in the menu, and decide how clipboard capture behaves.</p>
+            <ul class="feature-list">
+              <li>Remember between 10 and 200 clips</li>
+              <li>Choose how many clips appear in the panel</li>
+              <li>Control recording and launch at login</li>
+            </ul>
+          </div>
+          <div class="screenshot-img-wrap">
+            <img src="images/clipqueue-preferences-1280x800.png" alt="ClipQueue general preferences panel" loading="lazy" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRIVACY ── -->
+  <section class="privacy section" id="privacy">
+    <div class="container">
+      <div class="privacy-card">
+        <div class="privacy-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+
+        <div class="section-header" style="margin-bottom:0">
+          <p class="section-eyebrow">Privacy</p>
+          <h2 class="section-title">Your data stays on your Mac.<br/>Always.</h2>
+          <p class="section-subtitle" style="max-width:580px">ClipQueue is built with privacy as a first principle, not an afterthought.</p>
+        </div>
+
+        <div class="privacy-pillars">
+
+          <div class="privacy-pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            </div>
+            <h4>Fully Offline</h4>
+            <p>All clipboard processing happens entirely on your device. ClipQueue requires no internet connection and makes zero network requests.</p>
+          </div>
+
+          <div class="privacy-pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h4>No Data Leaves Your Mac</h4>
+            <p>Your clipboard contents — texts, images, passwords, and anything else you copy — is never transmitted to any server or third party.</p>
+          </div>
+
+          <div class="privacy-pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h4>No Accounts Required</h4>
+            <p>There is no sign-up, login, or user profile. ClipQueue works without knowing anything about who you are.</p>
+          </div>
+
+          <div class="privacy-pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+            </div>
+            <h4>Delete Anytime</h4>
+            <p>Clear individual clips or your entire history at any moment. When you delete — it's gone, completely and immediately.</p>
+          </div>
+
+        </div>
+
+        <div class="privacy-notice">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <p>ClipQueue does <strong>not</strong> collect analytics, crash reports, or any telemetry. It does not store any information outside the app and all processing is done entirely offline on your Mac.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DOWNLOAD CTA ── -->
+  <section class="cta section" id="download">
+    <div class="container">
+      <div class="cta-inner">
+        <img src="images/icon.png" alt="ClipQueue icon" class="cta-icon" />
+        <h2 class="cta-title">Start recovering<br/>what you copy</h2>
+        <p class="cta-subtitle">Available exclusively on the Mac App Store. Free to try.</p>
+        <a
+          id="cta-appstore"
+          href="https://apps.apple.com/app/id6762229906"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="appstore-badge"
+          aria-label="Download ClipQueue on the Mac App Store"
+        >
+          <img
+            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+            alt="Download on the App Store"
+            width="200"
+            height="67"
+          />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SUPPORT ── -->
+  <section class="support section" id="support">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Support</p>
+        <h2 class="section-title">We're here to help</h2>
+        <p class="section-subtitle">Have a question, found a bug, or just want to share feedback? Reach out and we'll get back to you.</p>
+      </div>
+
+      <div class="support-card">
+        <div class="support-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <h3>Contact Support</h3>
+        <p>Send an email to our support team and we'll respond as quickly as possible.</p>
+        <a
+          id="support-email"
+          href="mailto:apps@maadotaa.com?subject=ClipQueue%20Support"
+          class="btn btn-primary"
+          aria-label="Send support email to apps@maadotaa.com"
+        >
+          Email Support
+        </a>
+        <p class="support-email-label">apps@maadotaa.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/icon.png" alt="ClipQueue icon" class="footer-icon" />
+        <span>ClipQueue</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#support">Support</a>
+        <a href="https://apps.apple.com/app/id6762229906" target="_blank" rel="noopener noreferrer">App Store</a>
+      </nav>
+      <p class="footer-copy">&copy; 2025 Maadotaa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
